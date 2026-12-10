@@ -13,7 +13,7 @@ presskit_download_link                    :                                     
 app_icon                                  : assets/awake.png                           # Path to the app icon.
 app_name                                  : Blink                               # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Blink: Pause. Rest. Refocus.
+app_description                           : "Blink: Pause. Rest. Refocus."
 
 enable_smart_app_banner                   : false                                     # iOS App Store banner; disable for Android-only apps.
 
