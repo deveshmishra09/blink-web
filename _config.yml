@@ -1,5 +1,7 @@
 #page title
 page_title                                : blink-web                                          # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+url                                       : "https://deveshmishra09.github.io"
+baseurl                                   : "/blink-web"
 
 # App Info
 ios_app_id                                :                                           # iOS App Store ID; leave blank for Android-only apps.
@@ -22,7 +24,7 @@ enable_smart_app_banner                   : false                               
 # Information About Yourself
 your_name                                 : devzshx                                
 your_link                                 :                    
-your_city                                 : Agra                                
+your_city                                 : Agra
 email_address                             : devzshx@gmail.com
 linkedin_username                         :                                           
 linkedin_company                          :                                           
